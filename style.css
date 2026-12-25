@@ -1,0 +1,48 @@
+#startbutton {
+    width:250px;
+    height:100px;
+
+
+    border-radius: 20px;
+    font-size: 25px;
+
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+
+    cursor:pointer;
+ 
+
+    
+}
+
+
+#screen { 
+    border:5px;
+    border-radius: 20px;
+    border-color: black;
+    background-color: black;
+
+
+    margin: 20px auto;
+
+
+    width: 1000px;
+    height:600px;
+
+}
+
+#heading {
+
+    font-size: 50px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-align: center; 
+    /* for aligning text we have text align and for other stuff we have align items or whatever just so i dont forgt this again */
+
+}
+
+body {
+    text-align: center;
+}
+
+#besttiimebanner {
+    font-size: 25px;
+}
