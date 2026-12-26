@@ -16,10 +16,25 @@
 
 
 #screen { 
-    border:5px;
+    border: 5px solid black;
     border-radius: 20px;
-    border-color: black;
-    background-color: black;
+
+
+    /* border syntax is border: width style color  */ 
+    
+
+    background-color: cyan;
+
+    font-size: 35px;
+    text-align: center;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 200;
+
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
 
 
     margin: 20px auto;
@@ -34,6 +49,7 @@
 
     font-size: 50px;
     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-shadow: aquamarine;
     text-align: center; 
     /* for aligning text we have text align and for other stuff we have align items or whatever just so i dont forgt this again */
 
