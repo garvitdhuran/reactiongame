@@ -3,6 +3,11 @@ const screen = document.getElementById("screen");
 const topscore = document.getElementById("besttimebanner");
 
 
+const musicbtn = document.getElementById("musicbtn");
+
+const music = document.getElementById("verstapin");
+
+
 // here is set the ids in js so i can access them easier, or whatever 
 
 
@@ -11,8 +16,11 @@ let light = "waiting";
 
 
 let time_rn;
+// this is made for the counting time later 
 
 
+let best_time = 99999999999;
+// this part is tricky we are taking this so big because we want the first time to be the best automatically for the first time 
 
 
 
@@ -45,7 +53,13 @@ btn1.addEventListener("click", function () {
     }
     else if (light === "go") {
         let reaction = Date.now() - time_rn;
-        screen.textContent = "Hurray Your Reaction Time Is :" + reaction;
+
+        if (reaction < best_time) {
+            best_time = reaction ;
+            topscore.textContent = "TOP SCORE IS : " + best_time + "MS" + "!!!" ;
+        } 
+
+        screen.textContent = "Hurray Your Reaction Time Is :" + reaction + "MS"; 
 
         btn1.textContent = "Start Game !";
 
@@ -60,10 +74,20 @@ btn1.addEventListener("click", function () {
 
 });
 
-// when the button is clicked this code runs which is inside the function
 
-// click turns red and shows msg in screen
+music.addEventListener("click", function(){
+    if (music.paused) {
+        music.play();
+    }
 
+    else {
+        music.pause();
+        music.textContent = "⏸️" ;
+    }
+});
+
+
+// this is the music play and pause code 
 
 
 

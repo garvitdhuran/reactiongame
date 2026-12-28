@@ -9,6 +9,8 @@
     font-family:Verdana, Geneva, Tahoma, sans-serif;
 
     cursor:pointer;
+
+    font-weight: 300;
  
 
     
@@ -57,8 +59,36 @@
 
 body {
     text-align: center;
+
+    background: linear-gradient(to right, #c9b8ff, #ffc1e3 ) ;
+
+
+/* 
+    or we can use an image or gif, im letting the code be this way uncomment if you wanna use this 
+    background-image:url("backgroungimg.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+  */
+
 }
 
-#besttiimebanner {
-    font-size: 25px;
+#besttimebanner {
+    font-size: 30px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+
+    display:block;
+    padding:20px;
+    border:5px;
+    border-radius: 20px;
+
+    
+    margin:20px auto;
+
+
 }
+
+#music {
+    
+}
+
