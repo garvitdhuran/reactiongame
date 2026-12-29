@@ -75,19 +75,19 @@ btn1.addEventListener("click", function () {
 });
 
 
-music.addEventListener("click", function(){
+musicbtn.addEventListener("click", function(){
     if (music.paused) {
         music.play();
+        musicbtn.textContent = "🎶";
     }
 
     else {
         music.pause();
-        music.textContent = "⏸️" ;
+        musicbtn.textContent = "⏸️" ;
     }
-});
+})
 
-
-// this is the music play and pause code 
+// this is the music play and pause code and it works for god sake !!
 
 
 

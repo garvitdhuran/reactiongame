@@ -11,9 +11,11 @@
     cursor:pointer;
 
     font-weight: 300;
- 
 
-    
+    background-color:#222;
+
+    color:silver;
+
 }
 
 
@@ -25,7 +27,7 @@
     /* border syntax is border: width style color  */ 
     
 
-    background-color: cyan;
+    background-color: lightpink;
 
     font-size: 35px;
     text-align: center;
@@ -88,7 +90,17 @@ body {
 
 }
 
-#music {
-    
+#musicbtn {
+    position:fixed;
+
+    top:30px;
+    right:30px;
+
+    font-size: 30px;
+    border-radius:10px;
+
+    background-color:lavender;
+
+
 }
 
